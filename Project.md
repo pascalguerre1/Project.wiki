@@ -24,5 +24,7 @@ Users will be able to search attorneys by State/County/City and area of expertis
 3. Remove a review from <b>User1</b>
 ### For each human user, here is a list of relations with domain objects
 * <b>User1</b> creates <b>Reviews</b> and provide <b>Rating</b> for attorneys
+* <b>User2</b> receives <b>Reviews</b> and <b>Rating</b> from User1
+* <b>Admin User:</b> removes <b>Reviews</b> and <b>Rating</b> from User1
 ### For each domain object, here is a list of relations with other domain objects
 *
