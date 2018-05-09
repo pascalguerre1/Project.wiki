@@ -26,5 +26,6 @@ Users will be able to search attorneys by State/County/City and area of expertis
 * <b>User1</b> creates <b>Reviews</b> and provide <b>Rating</b> of attorneys
 * <b>User2</b> receives <b>Reviews</b> and <b>Rating</b> from User1
 * <b>Admin User:</b> removes <b>Reviews</b> and <b>Rating</b> from User1
+* <b>Admin User:</b> receives request to remove <b>Reviews/Rating</b> and supporting documents from User2
 ### For each domain object, here is a list of relations with other domain objects
 *
