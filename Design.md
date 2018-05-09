@@ -1,4 +1,4 @@
-# # # List of webpages
+# List of webpages
 
 * Login
 * Profile
