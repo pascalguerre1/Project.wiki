@@ -17,7 +17,7 @@ Users will be able to search attorneys by State/County/City and area of expertis
 * <u><b>Registered User2:</b></u>
 1. Search for and see reviews of attorneys
 2. Update/Edit profile
-3. Request <b>Admin User</b> to remove a review from <b>User1</b> providing a valid reason with supporting evidence
+3. Request <b>Admin User</b> to remove a review from <b>User1</b> while providing a valid reason with supporting evidence
 * <u><b>Admin User:</b></u>
 1. Search for and see reviews of attorneys
 2. Create/Read/Update/Delete <b>User1</b> and <b>User2</b>
