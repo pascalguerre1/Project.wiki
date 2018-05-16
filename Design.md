@@ -6,5 +6,6 @@
 * Login Page
 * Register Page
 * Profile Page
+* Edit Profile Page
 * Contact Page
 * Review/Rating Page
