@@ -1,7 +1,7 @@
 # List of webpages
 
 * Home/Search Page
-* Advanced Search Page
+* Advanced Search Page(s)
 * Search Result Page
 * Login Page
 * Register Page
