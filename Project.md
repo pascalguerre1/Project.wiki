@@ -5,8 +5,9 @@ This website will be a tool to help users make informed decisions when looking f
 Users will be able to search attorneys by State/County/City and area of expertise.
 
 ### Problem statement (related to the development of the website)
+* Learn how to use a Wireframe tool to create the design of the website 
 * Learn how to create/search/update a database
-* Learn how 
+* More to come...
 ### For each human user, here is a list of goals the user could accomplish using our Website
 * <u><b>Anonymous User:</b></u>
 1. Search for and see reviews of attorneys
