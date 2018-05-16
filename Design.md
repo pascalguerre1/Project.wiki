@@ -1,9 +1,10 @@
 # List of webpages
 
-* Home
+* Home/Search Page
+* Advanced Search Page
 * Login
-* Profile
 * Register
+* Profile
 * Contact
 * Search Page
 * Review/Rating Page
