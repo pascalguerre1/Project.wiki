@@ -31,4 +31,5 @@ Users will be able to search attorneys by State/County/City and area of expertis
 * <b>Admin User:</b> receives request to remove <b>Reviews/Rating</b> and supporting documents from User2
 ### For each domain object, here is a list of relations with other domain objects
 * Overall <b>Rating</b> for User2 is made up of many <b>Ratings</b>
+* Law firm object can include multiple User2 and have a Rating and calculated from individual User2 rating included in it
 
