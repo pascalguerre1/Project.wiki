@@ -5,7 +5,7 @@
 * [Search Result Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
 * [Register Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
 * [Login Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
-* Profile Page
+* [Profile Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
 * Edit Profile Page
 * Review/Rating Page
 * Contact Page
