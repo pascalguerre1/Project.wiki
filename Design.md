@@ -4,7 +4,7 @@
 * [Advanced Search Page(s)](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
 * [Search Result Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
 * [Register Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
-* Login Page
+* [Login Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
 * Profile Page
 * Edit Profile Page
 * Review/Rating Page
