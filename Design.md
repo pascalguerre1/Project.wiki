@@ -3,7 +3,7 @@
 * [Home/Search Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
 * [Advanced Search Page(s)](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
 * [Search Result Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
-* Register Page
+* [Register Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
 * Login Page
 * Profile Page
 * Edit Profile Page
