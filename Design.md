@@ -9,4 +9,4 @@
 * Account Settings Page
 * Review/Rating Page
 * [About us Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
-* Contact Page
+* [Contact us Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
