@@ -6,6 +6,7 @@
 * [Register Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
 * [Login Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
 * [Profile(Edit) Page](https://balsamiq.cloud/ssz1jq4/p7vd8lc)
-* Edit Profile Page
+* Account Settings Page
 * Review/Rating Page
+* About us Page
 * Contact Page
