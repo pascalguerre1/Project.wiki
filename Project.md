@@ -1,4 +1,4 @@
-# Welcome to Project Feedback!
+# Welcome to Project appJustice!
 ### Description
 The goal of this project is to design and create a website that will allow users to view and write <b>Reviews</b> about attorneys and also provide them a <b>Rating</b>.
 This website will be a tool to help users make informed decisions when looking for hiring an attorney.
